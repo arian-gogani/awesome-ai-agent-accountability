@@ -50,6 +50,7 @@ Contributions welcome — see [Contributing](#contributing). Listing is by relev
 
 - [Nobulex](https://github.com/arian-gogani/nobulex) — Open-source (MIT) reference implementation of the OWASP AST09 bilateral receipt pattern. Signed, hash-chained, offline-verifiable receipts for every agent action; Python (`pip install nobulex`) and TypeScript (`npm install @nobulex/core`) SDKs; six framework integrations. Verify a receipt with just the receipt and a public key — no operator trust.
 - [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) — governance and policy tooling for agent deployments, with an adopters registry.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) — checks signatures and file integrity in exported AI measurement records offline, so reviewers can inspect the evidence without access to the measurement service.
 - [OpenTelemetry](https://opentelemetry.io/) — the de facto standard for traces/metrics/logs; the operator-side observability layer that accountability records complement (traces tell you what your system saw; receipts tell a third party what happened).
 
 ## MCP Governance & Security Servers
